@@ -18,3 +18,5 @@ px346723
 place:Varanasi, India
 px181377
 place:Hallstatt, Austria
+px85278
+place:Copenhagen, Denmark
