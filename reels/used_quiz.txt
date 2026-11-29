@@ -22,3 +22,5 @@ px85278
 place:Copenhagen, Denmark
 px170725
 place:Prague, Czechia
+px10866
+place:New York City, USA
