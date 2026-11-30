@@ -24,3 +24,5 @@ px170725
 place:Prague, Czechia
 px10866
 place:New York City, USA
+px32311
+place:Salar de Uyuni, Bolivia
