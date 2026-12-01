@@ -30,3 +30,5 @@ px174262
 place:London, UK
 px84974
 place:Moscow, Russia
+px311473
+place:Cappadocia, Turkey
