@@ -32,3 +32,5 @@ px147996
 tq:Bathil sollaama irukkarathum oru bathil thaan
 px206889
 q:He who is brave is free.
+px22070
+tq:Theethum nandrum pirar thara vaaraa
