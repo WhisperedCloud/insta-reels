@@ -28,3 +28,5 @@ px32311
 place:Salar de Uyuni, Bolivia
 px174262
 place:London, UK
+px84974
+place:Moscow, Russia
