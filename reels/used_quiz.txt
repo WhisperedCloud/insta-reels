@@ -32,3 +32,5 @@ px84974
 place:Moscow, Russia
 px311473
 place:Cappadocia, Turkey
+px108429
+place:Cape Town, South Africa
