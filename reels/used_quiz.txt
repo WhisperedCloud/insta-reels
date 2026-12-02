@@ -34,3 +34,5 @@ px311473
 place:Cappadocia, Turkey
 px108429
 place:Cape Town, South Africa
+px332818
+place:Bora Bora
