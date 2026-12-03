@@ -38,3 +38,5 @@ px332818
 place:Bora Bora
 px16353
 place:Amsterdam, Netherlands
+px216704
+place:Seoul, South Korea
