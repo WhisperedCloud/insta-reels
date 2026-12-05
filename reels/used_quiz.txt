@@ -46,3 +46,5 @@ px378579
 place:Edinburgh, Scotland
 px376777
 place:Istanbul, Turkey
+px137573
+place:Petra, Jordan
