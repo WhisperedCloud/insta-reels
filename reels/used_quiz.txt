@@ -54,3 +54,5 @@ px153086
 place:Kyoto, Japan
 px12864
 place:Dubrovnik, Croatia
+px325869
+place:Amalfi Coast, Italy
