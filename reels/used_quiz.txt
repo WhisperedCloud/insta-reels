@@ -56,3 +56,5 @@ px12864
 place:Dubrovnik, Croatia
 px325869
 place:Amalfi Coast, Italy
+px165101
+place:Stockholm, Sweden
