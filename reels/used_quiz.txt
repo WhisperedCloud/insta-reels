@@ -60,3 +60,5 @@ px165101
 place:Stockholm, Sweden
 px163656
 place:Tokyo, Japan
+px9473
+place:Miami, USA
