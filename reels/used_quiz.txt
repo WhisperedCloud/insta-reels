@@ -66,3 +66,5 @@ px159455
 place:Barcelona, Spain
 px31998
 place:Neuschwanstein, Germany
+px78287
+place:Rio de Janeiro, Brazil
