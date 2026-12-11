@@ -70,3 +70,5 @@ px78287
 place:Rio de Janeiro, Brazil
 px39748
 place:Vancouver, Canada
+px128601
+place:Hawaii, USA
