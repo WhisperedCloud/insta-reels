@@ -78,3 +78,5 @@ px290613
 place:Niagara Falls
 px10806
 place:Florence, Italy
+px100369
+place:Bruges, Belgium
