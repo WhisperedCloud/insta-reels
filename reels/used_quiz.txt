@@ -76,3 +76,5 @@ px42825
 place:Toronto, Canada
 px290613
 place:Niagara Falls
+px10806
+place:Florence, Italy
