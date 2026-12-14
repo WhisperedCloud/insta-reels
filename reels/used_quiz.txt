@@ -82,3 +82,5 @@ px100369
 place:Bruges, Belgium
 px41747
 place:Singapore
+px28372
+place:New Zealand
