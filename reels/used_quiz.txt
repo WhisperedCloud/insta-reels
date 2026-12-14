@@ -80,3 +80,5 @@ px10806
 place:Florence, Italy
 px100369
 place:Bruges, Belgium
+px41747
+place:Singapore
