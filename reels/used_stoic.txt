@@ -90,3 +90,5 @@ px203870
 q:Some things are within our power, while others are not.
 px192011
 tq:Vizhunthathu thappu illa, ezhaama irukkarathu thaan thappu
+px1613
+q:It is not that we have a short time to live, but that we was
