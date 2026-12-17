@@ -92,3 +92,5 @@ px314739
 place:Zermatt, Switzerland
 px390058
 place:Shanghai, China
+px67201
+place:Lake Como, Italy
