@@ -94,3 +94,5 @@ px390058
 place:Shanghai, China
 px67201
 place:Lake Como, Italy
+px10345
+place:Norway Fjords
