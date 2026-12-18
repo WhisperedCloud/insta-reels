@@ -98,3 +98,5 @@ px10345
 place:Norway Fjords
 px325553
 place:Ha Long Bay, Vietnam
+px181518
+place:Hallstatt, Austria
