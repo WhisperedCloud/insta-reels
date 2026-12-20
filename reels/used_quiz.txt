@@ -104,3 +104,5 @@ px127669
 place:Rome, Italy
 px43232
 place:Santorini, Greece
+px264517
+place:Kuala Lumpur, Malaysia
