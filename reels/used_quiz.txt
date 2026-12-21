@@ -110,3 +110,5 @@ px408
 place:Grand Canyon, USA
 px373892
 place:Agra, India
+px85778
+place:Copenhagen, Denmark
