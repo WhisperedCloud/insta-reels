@@ -122,3 +122,5 @@ px144597
 q:The happiness of your life depends upon the quality of your 
 px31342
 tq:Compare panna nimmathi pogum, nandri sonna nimmathi varum
+px237553
+q:No man was ever wise by chance.
