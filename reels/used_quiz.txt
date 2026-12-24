@@ -120,3 +120,5 @@ px137038
 place:Banff, Canada
 px260741
 place:Sydney, Australia
+px328176
+place:Cappadocia, Turkey
