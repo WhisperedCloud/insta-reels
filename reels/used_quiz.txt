@@ -130,3 +130,5 @@ px129455
 place:Seoul, South Korea
 px216444
 place:Las Vegas, USA
+px128689
+place:Salar de Uyuni, Bolivia
