@@ -138,3 +138,5 @@ px168140
 place:Amsterdam, Netherlands
 px272514
 place:New York City, USA
+px214940
+place:Kyoto, Japan
