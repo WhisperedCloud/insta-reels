@@ -142,3 +142,5 @@ px37088
 q:Difficulties strengthen the mind, as labour does the body.
 px160972
 tq:Nethu mudinjathu, naalai theriyaathu, innaiku thaan un kaiyi
+px22555
+q:If it is not right, do not do it; if it is not true, do not 
