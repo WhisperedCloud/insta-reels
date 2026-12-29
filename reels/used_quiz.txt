@@ -142,3 +142,5 @@ px214940
 place:Kyoto, Japan
 px316206
 place:Iceland
+px85521
+place:Stockholm, Sweden
