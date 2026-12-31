@@ -150,3 +150,5 @@ px214946
 place:Tokyo, Japan
 px134564
 place:San Francisco, USA
+px340402
+place:Giza, Egypt
