@@ -152,3 +152,6 @@ px47712
 tq:Mella ponaalum paravaa illa, nikkaama po
 px215484
 q:The happiness of your life depends upon the quality of your 
+cycle:tq:reset
+px142380
+tq:Epporul yaar yaar vaai ketpinum, apporul meipporul kaanbathu
