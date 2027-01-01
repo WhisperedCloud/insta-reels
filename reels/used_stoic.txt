@@ -157,3 +157,6 @@ px142380
 tq:Epporul yaar yaar vaai ketpinum, apporul meipporul kaanbathu
 px37424
 q:The best revenge is not to be like your enemy.
+cycle:tq:reset
+px186245
+tq:Nunalum than vaayaal kedum
