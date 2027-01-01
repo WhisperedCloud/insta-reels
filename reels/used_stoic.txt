@@ -155,3 +155,5 @@ q:The happiness of your life depends upon the quality of your
 cycle:tq:reset
 px142380
 tq:Epporul yaar yaar vaai ketpinum, apporul meipporul kaanbathu
+px37424
+q:The best revenge is not to be like your enemy.
