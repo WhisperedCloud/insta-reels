@@ -154,3 +154,5 @@ px340402
 place:Giza, Egypt
 px302182
 place:Cape Town, South Africa
+px120404
+place:Neuschwanstein, Germany
