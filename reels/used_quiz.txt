@@ -152,3 +152,5 @@ px134564
 place:San Francisco, USA
 px340402
 place:Giza, Egypt
+px302182
+place:Cape Town, South Africa
