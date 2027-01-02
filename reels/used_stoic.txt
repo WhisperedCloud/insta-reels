@@ -160,3 +160,5 @@ q:The best revenge is not to be like your enemy.
 cycle:tq:reset
 px186245
 tq:Nunalum than vaayaal kedum
+px289855
+q:Waste no more time arguing about what a good man should be. 
